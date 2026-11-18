@@ -1,0 +1,2 @@
+"""Yandex Market marketplace adapter."""
+

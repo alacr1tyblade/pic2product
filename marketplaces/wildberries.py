@@ -1,0 +1,2 @@
+"""Wildberries marketplace adapter."""
+

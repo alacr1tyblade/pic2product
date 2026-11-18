@@ -1,0 +1,2 @@
+"""Base marketplace adapter interface."""
+

@@ -1,0 +1,2 @@
+"""Marketplace result aggregation."""
+
