@@ -1,3 +1,7 @@
+from transformers.utils.logging import disable_progress_bar
+
+disable_progress_bar()
+
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
 MODEL_ID = "Qwen/Qwen3-0.6B"
