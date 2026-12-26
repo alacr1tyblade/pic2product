@@ -2,14 +2,16 @@ def get_user_input():
     print("=======pic2product=======")
     print("1. Поиск по фотографии")
     print("2. Поиск по названию")
+    print("3. Выйти")
 
-    choice = input("Выберите опцию (1 или 2): ")
+    choice = input("Выберите опцию (1, 2 или 3): ")
 
-    while choice not in ("1", "2"):
+    while choice not in ("1", "2", "3"):
         print("Пожалуйста, укажите корректную опцию ")
         print("1. Поиск по фотографии")
         print("2. Поиск по названию")
-        choice = input("Выберите опцию (1 или 2): ")
+        print("3. Выйти")
+        choice = input("Выберите опцию (1, 2 или 3): ")
 
     return choice
 
