@@ -1,5 +1,3 @@
-"""Load the local SmolVLM model and processor."""
-
 import torch
 from transformers import AutoModelForImageTextToText, AutoProcessor
 from transformers.utils.logging import disable_progress_bar

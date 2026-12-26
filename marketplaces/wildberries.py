@@ -1,5 +1,3 @@
-"""Wildberries search-link adapter."""
-
 from marketplaces.base import MarketplaceAdapter
 
 

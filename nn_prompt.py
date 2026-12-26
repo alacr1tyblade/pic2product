@@ -1,5 +1,3 @@
-"""Generate a concise marketplace query with SmolVLM."""
-
 import torch
 from PIL import Image
 

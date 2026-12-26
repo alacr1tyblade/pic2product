@@ -1,5 +1,3 @@
-"""Build a unified set of marketplace search links."""
-
 from dataclasses import dataclass
 
 from marketplaces import (

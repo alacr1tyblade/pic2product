@@ -1,5 +1,3 @@
-"""Load product images and search marketplaces using their visual content."""
-
 from pathlib import Path
 
 from PIL import Image, ImageOps, UnidentifiedImageError

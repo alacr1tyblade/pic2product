@@ -1,5 +1,3 @@
-"""Yandex Market search-link adapter."""
-
 from marketplaces.base import MarketplaceAdapter
 
 

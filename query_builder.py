@@ -1,6 +1,3 @@
-"""Prompt construction for turning user input into marketplace search terms."""
-
-
 def build_prompt(query: str | None = None, *, has_image: bool = False) -> str:
     if query is not None:
         query = query.strip()

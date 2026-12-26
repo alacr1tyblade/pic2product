@@ -1,5 +1,3 @@
-"""Format marketplace search links for console output."""
-
 from aggregator import SearchLink
 
 

@@ -1,5 +1,3 @@
-"""Shared interface for marketplace search-link adapters."""
-
 from abc import ABC, abstractmethod
 from urllib.parse import urlencode
 
